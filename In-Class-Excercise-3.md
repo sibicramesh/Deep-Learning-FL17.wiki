@@ -5,9 +5,9 @@
 
 3. Change some parameters like Learning Rate then see the change in Loss
 
-![](https://github.com/sibicramesh/Deep-Learning-FL17/tree/master/Deep-Learning-ICE/ICE-3/5%20(3).png?raw=true)
+![](https://github.com/sibicramesh/Deep-Learning-FL17/blob/master/Deep-Learning-ICE/ICE-3/5%20(3).png)
 
-![](https://github.com/sibicramesh/Deep-Learning-FL17/tree/master/Deep-Learning-ICE/ICE-3/5%20(4).png)
+![](https://github.com/sibicramesh/Deep-Learning-FL17/blob/master/Deep-Learning-ICE/ICE-3/5%20(4).png)
 
 BEFORE MODIFICATION
 ![](https://github.com/sibicramesh/Deep-Learning-FL17/tree/master/Deep-Learning-ICE/ICE-3/5%20(5).png)
