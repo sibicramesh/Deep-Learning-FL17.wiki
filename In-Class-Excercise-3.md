@@ -10,9 +10,9 @@
 ![](https://github.com/sibicramesh/Deep-Learning-FL17/blob/master/Deep-Learning-ICE/ICE-3/5%20(4).png)
 
 BEFORE MODIFICATION
-![](https://github.com/sibicramesh/Deep-Learning-FL17/tree/master/Deep-Learning-ICE/ICE-3/5%20(5).png)
+![](https://github.com/sibicramesh/Deep-Learning-FL17/blob/master/Deep-Learning-ICE/ICE-3/5%20(5).png)
 
 AFTER MODIFICATION
-![](https://github.com/sibicramesh/Deep-Learning-FL17/tree/master/Deep-Learning-ICE/ICE-3/5%20(2).png)
+![](https://github.com/sibicramesh/Deep-Learning-FL17/blob/master/Deep-Learning-ICE/ICE-3/5%20(2).png)
 
-![](https://github.com/sibicramesh/Deep-Learning-FL17/tree/master/Deep-Learning-ICE/ICE-3/5%20(1).png)
+![](https://github.com/sibicramesh/Deep-Learning-FL17/blob/master/Deep-Learning-ICE/ICE-3/5%20(1).png)
